@@ -1,0 +1,9 @@
+[build]
+  publish = "."
+  functions = "netlify/functions"
+
+[[headers]]
+  for = "/The-OrderFlow-Code.pdf"
+  [headers.values]
+    Content-Disposition = "attachment; filename=\"The-OrderFlow-Code.pdf\""
+    Cache-Control = "public, max-age=3600"
